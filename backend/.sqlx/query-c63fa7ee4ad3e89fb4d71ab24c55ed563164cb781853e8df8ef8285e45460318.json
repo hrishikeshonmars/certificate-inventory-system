@@ -1,0 +1,18 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO certificates (id, subject, issuer, expiration, san_entries)\n     VALUES ($1,$2,$3,$4,$5)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Uuid",
+        "Text",
+        "Text",
+        "Timestamp",
+        "TextArray"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "c63fa7ee4ad3e89fb4d71ab24c55ed563164cb781853e8df8ef8285e45460318"
+}
